@@ -1,0 +1,1085 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APR Garments | Custom Stitching &amp; Uniform Solutions</title>
+  <meta name="description" content="Custom-stitched school uniforms, doctor coats, corporate wear, kids wear, karate, petrol pump and hotel uniforms." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #171717;
+      --charcoal: #222222;
+      --gold: #d8c5a5;
+      --ivory: #f7f5f0;
+      --border: #e2dfd7;
+      --muted: #4a4a4a;
+      --label: #595959;
+      --input-border: #c9c4b8;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img, svg { display: block; max-width: 100%; }
+    h1, h2, h3, .display { font-family: 'Poppins', 'Inter', sans-serif; }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 80px 0; }
+    .eyebrow {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      font-size: 13px;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      color: var(--label);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 25px;
+      border-radius: 6px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      font-size: 12px;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: opacity .2s, transform .2s;
+    }
+    .btn:hover { opacity: .88; transform: translateY(-1px); }
+    .btn:disabled { opacity: .6; cursor: not-allowed; transform: none; }
+    .btn-outline { border-color: var(--white); color: var(--white); background: transparent; }
+    .btn-gold { background: var(--gold); color: var(--ink); }
+    .btn-ink { background: var(--ink); color: var(--white); width: 100%; padding: 16px 24px; }
+
+    /* Photo placeholders: swap the background for the exported Figma image */
+    .photo {
+      background:
+        radial-gradient(circle at 30% 20%, rgba(255,255,255,.12), transparent 55%),
+        linear-gradient(135deg, #3a3a3a 0%, #1f1f1f 60%, #2c2a26 100%);
+    }
+
+    /* ---------- Header ---------- */
+    header {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 50;
+      background: rgba(23, 23, 23, .8);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .nav {
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .logo {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      font-size: 20px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--ivory);
+    }
+    .nav-links { display: flex; gap: 24px; align-items: center; }
+    .nav-links a {
+      font-weight: 500;
+      font-size: 12px;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--white);
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      border: 1px solid var(--gold);
+      color: var(--gold) !important;
+      padding: 11px 25px;
+      border-radius: 6px;
+    }
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 0;
+      color: var(--white);
+      cursor: pointer;
+      padding: 6px;
+    }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      position: relative;
+      min-height: 960px;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(180deg, rgba(23,23,23,.72) 0%, rgba(23,23,23,.7) 100%),
+        linear-gradient(135deg, #3b3a37 0%, #1d1d1d 55%, #2a2823 100%);
+      color: var(--white);
+      padding-top: 80px;
+    }
+    .hero-inner {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 680px;
+      padding: 80px 0;
+      width: 100%;
+    }
+    .hero-body { display: flex; flex-direction: column; gap: 24px; max-width: 768px; }
+    .hero-tag {
+      align-self: flex-start;
+      background: rgba(23,23,23,.9);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      font-size: 13px;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .hero h1 {
+      font-weight: 700;
+      font-size: 52px;
+      line-height: 62px;
+      letter-spacing: -.5px;
+      text-transform: uppercase;
+    }
+    .hero p.lead {
+      font-size: 18px;
+      line-height: 28px;
+      color: var(--ivory);
+      max-width: 738px;
+    }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 16px; padding-top: 4px; }
+    .hero-tagline {
+      border-top: 1px solid rgba(139,139,139,.44);
+      padding-top: 33px;
+      font-weight: 500;
+      font-size: 17px;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    /* ---------- Brand intro ---------- */
+    .intro-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 32px;
+      align-items: center;
+    }
+    .intro-photo {
+      grid-column: 1 / span 5;
+      height: 664px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      overflow: hidden;
+      box-shadow: 0 1px 2px rgba(0,0,0,.05);
+    }
+    .intro-copy {
+      grid-column: 7 / span 6;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .intro-copy h2 {
+      font-weight: 700;
+      font-size: 39px;
+      line-height: 44px;
+      letter-spacing: -.3px;
+      margin-top: 8px;
+    }
+    .intro-copy p { font-size: 21px; line-height: 28px; color: var(--muted); }
+    .text-link {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 500;
+      font-size: 15px;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--ink);
+      padding-bottom: 5px;
+    }
+
+    /* ---------- Services grid ---------- */
+    .services { background: var(--white); }
+    .section-head { display: flex; flex-direction: column; gap: 8px; max-width: 672px; margin-bottom: 32px; }
+    .section-head h2 {
+      font-weight: 700;
+      font-size: 37px;
+      line-height: 44px;
+      letter-spacing: -.3px;
+    }
+    .section-head p { font-size: 17px; line-height: 26px; color: var(--muted); margin-top: 8px; }
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .tile {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--charcoal);
+      display: flex;
+      align-items: flex-end;
+      color: var(--white);
+      min-height: 320px;
+    }
+    .tile .photo { position: absolute; inset: 0; }
+    .tile::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(23,23,23,.95), rgba(23,23,23,0) 55%);
+    }
+    .tile-body {
+      position: relative;
+      z-index: 1;
+      padding: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      width: 100%;
+    }
+    .tile-num {
+      font-weight: 500;
+      font-size: 14px;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+    .tile-text { font-size: 17px; line-height: 26px; color: var(--white); }
+    .tile-arrow { color: var(--gold); flex-shrink: 0; opacity: 0; transition: opacity .2s; }
+    .tile:hover .tile-arrow { opacity: 1; }
+    .t-7 { grid-column: 1 / span 7; height: 384px; }
+    .t-5 { grid-column: 8 / span 5; height: 384px; }
+    .t-4a { grid-column: 1 / span 4; height: 320px; }
+    .t-4b { grid-column: 5 / span 4; height: 320px; }
+    .t-4c { grid-column: 9 / span 4; height: 320px; }
+    .t-5b { grid-column: 1 / span 5; height: 384px; }
+    .t-7b { grid-column: 6 / span 7; height: 384px; }
+
+    /* ---------- Why choose us ---------- */
+    .why { background: var(--ivory); }
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .article {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 25px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .article svg { color: var(--ink); }
+    .article h3 {
+      font-weight: 600;
+      font-size: 15px;
+      letter-spacing: .375px;
+      text-transform: uppercase;
+    }
+    .article p { font-size: 14px; line-height: 22px; color: var(--muted); }
+
+    /* ---------- Stats ---------- */
+    .stats { background: var(--ink); color: var(--ivory); }
+    .stats h2 {
+      font-weight: 700;
+      font-size: 36px;
+      line-height: 44px;
+      letter-spacing: -.3px;
+      max-width: 672px;
+    }
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--charcoal);
+      margin-top: 32px;
+    }
+    .stat {
+      padding: 32px 25px 32px 24px;
+      border-right: 1px solid var(--charcoal);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .stat:first-child { padding-left: 0; }
+    .stat:last-child { border-right: 0; }
+    .stat-num {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 52px;
+      line-height: 62px;
+      letter-spacing: -.5px;
+      color: var(--gold);
+    }
+    .stat-label {
+      font-weight: 500;
+      font-size: 12px;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--ivory);
+    }
+
+    /* ---------- Enquiry split ---------- */
+    .enquiry { display: grid; grid-template-columns: 5fr 7fr; min-height: 650px; }
+    .enquiry-panel {
+      position: relative;
+      background: var(--ink);
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      color: var(--white);
+    }
+    .enquiry-panel .photo { position: absolute; inset: 0; }
+    .enquiry-panel .overlay { position: absolute; inset: 0; background: rgba(23,23,23,.75); }
+    .panel-content {
+      position: relative;
+      padding: 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .panel-content h2 {
+      font-weight: 700;
+      font-size: 36px;
+      line-height: 44px;
+      letter-spacing: -.3px;
+      text-transform: uppercase;
+    }
+    .panel-content p { font-size: 16px; line-height: 26px; color: var(--ivory); }
+    .panel-phone {
+      border-top: 1px solid rgba(255,255,255,.2);
+      padding-top: 9px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .panel-phone a {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      font-size: 20px;
+      color: var(--gold);
+    }
+    .enquiry-form-wrap {
+      background: var(--white);
+      padding: 64px 85px;
+      display: flex;
+      align-items: center;
+    }
+    .form-inner { width: 100%; max-width: 576px; display: flex; flex-direction: column; gap: 24px; }
+    .form-inner h3 {
+      font-weight: 600;
+      font-size: 24px;
+      letter-spacing: -.15px;
+      line-height: 32px;
+    }
+    form { display: flex; flex-direction: column; gap: 16px; }
+    .field-row { display: flex; gap: 16px; }
+    .field { display: flex; flex-direction: column; gap: 4px; flex: 1; min-width: 0; }
+    .field label {
+      font-weight: 500;
+      font-size: 12px;
+      letter-spacing: .2px;
+      color: var(--ink);
+    }
+    .field input {
+      width: 100%;
+      height: 48px;
+      padding: 15px 17px;
+      border: 1px solid var(--input-border);
+      border-radius: 6px;
+      font: 400 14px 'Inter', sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      outline: none;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    .field input::placeholder { color: var(--label); }
+    .field input:focus { border-color: var(--ink); box-shadow: 0 0 0 3px rgba(23,23,23,.08); }
+    .form-note {
+      text-align: center;
+      font-size: 14px;
+      line-height: 22px;
+      color: var(--label);
+    }
+    .form-status {
+      font-size: 14px;
+      line-height: 22px;
+      text-align: center;
+      min-height: 22px;
+    }
+    .form-status.ok { color: #2e6b3f; }
+    .form-status.err { color: #9b2c2c; }
+
+    /* ---------- Testimonials ---------- */
+    .testimonials { background: var(--ink); color: var(--ivory); }
+    .testimonials .eyebrow { color: var(--gold); }
+    .testimonials h2 {
+      font-weight: 700;
+      font-size: 36px;
+      line-height: 44px;
+      letter-spacing: -.3px;
+      margin-top: 8px;
+    }
+    .testi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 32px;
+    }
+    .testi {
+      background: var(--charcoal);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 12px;
+      padding: 25px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .stars { display: flex; gap: 4px; color: var(--gold); }
+    .testi blockquote {
+      font-size: 16px;
+      line-height: 26px;
+      color: var(--ivory);
+    }
+    .testi-foot {
+      border-top: 1px solid rgba(255,255,255,.1);
+      padding-top: 17px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-top: auto;
+    }
+    .testi-foot strong { font-weight: 600; font-size: 15px; color: var(--ivory); }
+    .testi-foot span {
+      font-weight: 500;
+      font-size: 12px;
+      letter-spacing: .6px;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    /* ---------- FAQ ---------- */
+    .faq { background: var(--ivory); }
+    .faq-wrap { max-width: 896px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px; }
+    .faq h2 {
+      font-weight: 700;
+      font-size: 36px;
+      line-height: 44px;
+      letter-spacing: -.3px;
+      text-align: center;
+    }
+    .faq-list { display: flex; flex-direction: column; gap: 16px; }
+    details {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 26px;
+      color: var(--ink);
+    }
+    summary::-webkit-details-marker { display: none; }
+    .chev { flex-shrink: 0; transition: transform .25s; }
+    details[open] .chev { transform: rotate(180deg); }
+    .faq-answer {
+      padding: 0 24px 24px;
+      font-size: 16px;
+      line-height: 26px;
+      color: var(--muted);
+    }
+
+    /* ---------- Closing CTA ---------- */
+    .cta {
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(rgba(23,23,23,.75), rgba(23,23,23,.75)),
+        linear-gradient(135deg, #3b3a37 0%, #1d1d1d 60%, #2a2823 100%);
+      color: var(--white);
+      text-align: center;
+      padding: 112px 24px;
+    }
+    .cta-inner { max-width: 896px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 24px; }
+    .cta h2 {
+      font-weight: 700;
+      font-size: 36px;
+      line-height: 44px;
+      letter-spacing: -.3px;
+      text-transform: uppercase;
+    }
+    .cta p { font-size: 18px; line-height: 28px; color: var(--ivory); }
+
+    /* ---------- Footer ---------- */
+    footer { background: var(--ink); border-top: 1px solid var(--charcoal); color: var(--ivory); }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr 1fr;
+      gap: 32px;
+      padding: 64px 0 25px;
+    }
+    .footer-brand { display: flex; flex-direction: column; gap: 16px; }
+    .footer-brand .logo { font-size: 20px; }
+    .footer-brand .tag { font-weight: 600; font-size: 15px; color: var(--gold); line-height: 20px; }
+    .footer-brand p { font-size: 14px; line-height: 22px; color: rgba(247,245,240,.8); }
+    footer h4 {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 26px;
+      color: var(--ivory);
+      margin-bottom: 16px;
+    }
+    footer ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    footer ul a { font-size: 14px; line-height: 22px; color: rgba(247,245,240,.8); }
+    footer ul a:hover { color: var(--gold); }
+    .contact-line { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--ivory); }
+    .socials { display: flex; gap: 8px; margin-top: 16px; }
+    .socials a {
+      width: 36px; height: 36px;
+      border-radius: 6px;
+      background: var(--charcoal);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--ivory);
+      transition: color .2s;
+    }
+    .socials a:hover { color: var(--gold); }
+    .copyright {
+      border-top: 1px solid var(--charcoal);
+      padding: 25px 0 32px;
+      font-size: 14px;
+      line-height: 22px;
+      color: rgba(247,245,240,.75);
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 1100px) {
+      .nav-links { gap: 16px; }
+      .nav-links a { font-size: 11px; letter-spacing: 1px; }
+      .why-grid { grid-template-columns: repeat(2, 1fr); }
+      .stats-row { grid-template-columns: repeat(2, 1fr); }
+      .stat:nth-child(2) { border-right: 0; }
+      .stat:nth-child(3) { padding-left: 0; }
+    }
+    @media (max-width: 960px) {
+      .menu-toggle { display: block; }
+      .nav-links {
+        position: absolute;
+        top: 80px; left: 0; right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        background: var(--ink);
+        border-top: 1px solid var(--charcoal);
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height .3s ease;
+      }
+      .nav-links.open { max-height: 480px; }
+      .nav-links a { padding: 16px 24px; border-bottom: 1px solid var(--charcoal); }
+      .nav-cta { margin: 16px 24px; text-align: center; }
+      .hero { min-height: auto; }
+      .hero-inner { min-height: auto; gap: 48px; }
+      .hero h1 { font-size: 40px; line-height: 48px; }
+      .intro-photo { grid-column: 1 / -1; height: 480px; }
+      .intro-copy { grid-column: 1 / -1; }
+      .intro-copy h2 { font-size: 32px; line-height: 40px; }
+      .service-grid { grid-template-columns: 1fr 1fr; }
+      .t-7, .t-5, .t-4a, .t-4b, .t-4c, .t-5b, .t-7b { grid-column: auto; height: 320px; }
+      .t-7, .t-5 { grid-column: span 1; }
+      .t-7b { grid-column: 1 / -1; }
+      .t-5b { grid-column: 1 / -1; }
+      .t-4c { grid-column: 1 / -1; }
+      .enquiry { grid-template-columns: 1fr; }
+      .enquiry-panel { min-height: 420px; }
+      .enquiry-form-wrap { padding: 56px 24px; }
+      .testi-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 600px) {
+      .section { padding: 56px 0; }
+      .container { padding: 0 20px; }
+      .hero h1 { font-size: 32px; line-height: 40px; }
+      .hero p.lead { font-size: 16px; line-height: 26px; }
+      .hero-tagline { font-size: 13px; }
+      .section-head h2, .intro-copy h2, .stats h2, .testimonials h2,
+      .faq h2, .cta h2 { font-size: 28px; line-height: 36px; }
+      .intro-copy p { font-size: 17px; line-height: 26px; }
+      .intro-photo { height: 360px; }
+      .service-grid { grid-template-columns: 1fr; }
+      .t-7, .t-5, .t-4a, .t-4b, .t-4c, .t-5b, .t-7b { height: 300px; grid-column: 1 / -1; }
+      .why-grid { grid-template-columns: 1fr; }
+      .stats-row { grid-template-columns: 1fr; }
+      .stat, .stat:first-child, .stat:nth-child(2), .stat:nth-child(3) { padding: 28px 0; border-right: 0; border-bottom: 1px solid var(--charcoal); }
+      .stat:last-child { border-bottom: 0; }
+      .stat-num { font-size: 42px; line-height: 50px; }
+      .panel-content { padding: 32px 24px; }
+      .panel-content h2 { font-size: 28px; line-height: 36px; }
+      .field-row { flex-direction: column; gap: 16px; }
+      .testi-grid { gap: 16px; }
+      .faq-list summary { font-size: 16px; padding: 20px; }
+      .faq-answer { padding: 0 20px 20px; }
+      .cta { padding: 72px 20px; }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header>
+    <div class="container nav">
+      <a href="#top" class="logo">APR Garments</a>
+      <nav>
+        <div class="nav-links" id="navLinks">
+          <a href="#top">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Collections</a>
+          <a href="#why">Why Us</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+          <a href="#contact" class="nav-cta">Get a Quote</a>
+        </div>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-body">
+          <span class="hero-tag">APR Garments | Custom Stitching &amp; Uniform Solutions</span>
+          <h1>Crafted to Fit.<br />Made to Impress.</h1>
+          <p class="lead">From everyday uniforms to professional workwear, we create custom-stitched clothing that brings comfort, quality, and confidence together.</p>
+          <div class="hero-ctas">
+            <a href="#services" class="btn btn-outline">Explore Our Services</a>
+            <a href="#contact" class="btn btn-gold">Request a Quote</a>
+          </div>
+        </div>
+        <p class="hero-tagline">Quality in every thread. Precision in every stitch.</p>
+      </div>
+    </section>
+
+    <!-- ============ BRAND INTRO ============ -->
+    <section class="section" id="about" style="background: var(--ivory);">
+      <div class="container intro-grid">
+        <div class="intro-photo photo" role="img" aria-label="Pattern cutter inspecting tailored charcoal and ivory uniform fabric"></div>
+        <div class="intro-copy">
+          <div>
+            <span class="eyebrow" style="color: #595959;">Who We Are</span>
+            <h2>Every Profession Has a Look. We Help Create It.</h2>
+          </div>
+          <p>At APR Garments, we believe the right clothing makes a difference. We specialize in custom stitching solutions for institutions, businesses, and individuals. From selecting the right style to delivering the final stitched garment, we focus on quality, comfort, and attention to detail.</p>
+          <a href="#services" class="text-link">
+            Discover APR Garments
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Our Expertise</span>
+          <h2>Designed for Every Role.<br />Stitched for Every Need.</h2>
+          <p>Different professions. Different requirements. One commitment to quality.</p>
+        </div>
+
+        <div class="service-grid">
+          <a href="#contact" class="tile t-7 photo">
+            <div class="tile-body">
+              <div><div class="tile-num">01 – School Uniforms</div><div class="tile-text">Comfortable uniforms made for everyday learning.</div></div>
+            </div>
+          </a>
+          <a href="#contact" class="tile t-5 photo">
+            <div class="tile-body">
+              <div><div class="tile-num">02 – Doctor Coats</div><div class="tile-text">Professional wear designed for confidence and comfort.</div></div>
+              <svg class="tile-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </div>
+          </a>
+          <a href="#contact" class="tile t-4a photo">
+            <div class="tile-body">
+              <div><div class="tile-num">03 – Corporate Uniforms</div><div class="tile-text">Give your team a smart, consistent identity.</div></div>
+            </div>
+          </a>
+          <a href="#contact" class="tile t-4b photo">
+            <div class="tile-body">
+              <div><div class="tile-num">04 – Kids Wear</div><div class="tile-text">Comfortable clothing with thoughtful finishing.</div></div>
+            </div>
+          </a>
+          <a href="#contact" class="tile t-4c photo">
+            <div class="tile-body">
+              <div><div class="tile-num">05 – Karate Uniforms</div><div class="tile-text">Made for movement, comfort, and training.</div></div>
+              <svg class="tile-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </div>
+          </a>
+          <a href="#contact" class="tile t-5b photo">
+            <div class="tile-body">
+              <div><div class="tile-num">06 – Petrol Pump Uniforms</div><div class="tile-text">Professional uniforms for frontline teams.</div></div>
+            </div>
+          </a>
+          <a href="#contact" class="tile t-7b photo">
+            <div class="tile-body">
+              <div><div class="tile-num">07 – Hotel Uniforms</div><div class="tile-text">Stylish hospitality wear for a polished appearance.</div></div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY CHOOSE US ============ -->
+    <section class="section why" id="why">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Why APR Garments</span>
+          <h2>The Difference Is in Every Detail.</h2>
+        </div>
+        <div class="why-grid">
+          <article class="article">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21.3 15.3 8.7 2.7a1 1 0 0 0-1.4 0L2.7 7.3a1 1 0 0 0 0 1.4l12.6 12.6a1 1 0 0 0 1.4 0l4.6-4.6a1 1 0 0 0 0-1.4z"/><line x1="7" y1="9" x2="9" y2="11"/><line x1="10" y1="6" x2="12" y2="8"/><line x1="13" y1="12" x2="15" y2="14"/></svg>
+            <h3>Precision Stitching</h3>
+            <p>Attention to detail in every seam, stitch, and finish.</p>
+          </article>
+          <article class="article">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+            <h3>Custom Requirements</h3>
+            <p>Your designs, sizes, and preferences guide every order.</p>
+          </article>
+          <article class="article">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><polyline points="3 8 12 13 21 8"/><line x1="12" y1="13" x2="12" y2="21"/></svg>
+            <h3>Bulk Order Capability</h3>
+            <p>Uniform solutions for institutions, companies, and organizations.</p>
+          </article>
+          <article class="article">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3z"/><path d="M3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg>
+            <h3>Customer-First Approach</h3>
+            <p>We understand your requirements before bringing your order to life.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="section stats">
+      <div class="container">
+        <h2>Quality Isn't Just What We Promise. It's What We Practice.</h2>
+        <div class="stats-row">
+          <div class="stat"><div class="stat-num">500+</div><div class="stat-label">Happy Customers</div></div>
+          <div class="stat"><div class="stat-num">10+</div><div class="stat-label">Clothing Categories</div></div>
+          <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Quality Focus</div></div>
+          <div class="stat"><div class="stat-num">On-Time</div><div class="stat-label">Order Delivery</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ENQUIRY ============ -->
+    <section class="enquiry" id="contact">
+      <div class="enquiry-panel">
+        <div class="photo"></div>
+        <div class="overlay"></div>
+        <div class="panel-content">
+          <h2>Your Idea. Our Craft.<br />One Perfect Fit.</h2>
+          <p>Tell us what you need. Whether it's a uniform order for your organization or custom stitching for your requirements, we're ready to help.</p>
+          <div class="panel-phone">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d8c5a5" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            <a href="tel:+918072521493">+91 80725 21493</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="enquiry-form-wrap">
+        <div class="form-inner">
+          <h3>Let's Talk About Your Order.</h3>
+          <form id="enquiryForm" novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required autocomplete="tel" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="email">Email Address (Optional)</label>
+              <input type="email" id="email" name="email" placeholder="you@organization.com" autocomplete="email" />
+            </div>
+            <button type="submit" class="btn btn-ink" id="submitBtn">Request My Quote →</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            <p class="form-note">We'll get in touch to understand your requirements.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section testimonials" id="reviews">
+      <div class="container">
+        <div class="section-head" style="margin-bottom: 0;">
+          <span class="eyebrow">The Words That Matter</span>
+          <h2>Trusted by Customers.<br />Defined by Quality.</h2>
+        </div>
+        <div class="testi-grid">
+          <article class="testi">
+            <div class="stars" aria-label="5 out of 5 stars">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.1 8.6 22 9.3 17 14 18.2 21 12 17.6 5.8 21 7 14 2 9.3 8.9 8.6 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.1 8.6 22 9.3 17 14 18.2 21 12 17.6 5.8 21 7 14 2 9.3 8.9 8.6 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.1 8.6 22 9.3 17 14 18.2 21 12 17.6 5.8 21 7 14 2 9.3 8.9 8.6 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.1 8.6 22 9.3 17 14 18.2 21 12 17.6 5.8 21 7 14 2 9.3 8.9 8.6 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.1 8.6 22 9.3 17 14 18.2 21 12 17.6 5.8 21 7 14 2 9.3 8.9 8.6 12 2"/></svg>
+            </div>
+            <blockquote>"The stitching quality was good, and the uniforms were delivered as discussed. Happy with the overall service."</blockquote>
+            <div class="testi-foot"><strong>Customer Name</strong><span>School Uniforms</span></div>
+          </article>
+          <article class="testi">
+            <div class="stars" aria-label="5 out of 5 stars">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.1 8.6 22 9.3 17 14 18.2 21 12 17.6 5.8 21 7 14 2 9.3 8.9 8.6 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.1 8.6 22 9.3 17 14 18.2 21 12 17.6 5.8 21 7 14 2 9.3 8.9 8.6 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.1 8.6 22 9.3 17 14 18.2 21 12 17.6 5.8 21 7 14 2 9.3 8.9 8.6 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.1 8.6 22 9.3 17 14 18.2 21 12 17.6 5.8 21 7 14 2 9.3 8.9 8.6 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.1 8.6 22 9.3 17 14 18.2 21 12 17.6 5.8 21 7 14 2 9.3 8.9 8.6 12 2"/></svg>
+            </div>
+            <blockquote>"We needed uniforms for our staff, and the finishing was neat. The team understood our requirements well."</blockquote>
+            <div class="testi-foot"><strong>Customer Name</strong><span>Corporate Uniforms</span></div>
+          </article>
+          <article class="testi">
+            <div class="stars" aria-label="5 out of 5 stars">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.1 8.6 22 9.3 17 14 18.2 21 12 17.6 5.8 21 7 14 2 9.3 8.9 8.6 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.1 8.6 22 9.3 17 14 18.2 21 12 17.6 5.8 21 7 14 2 9.3 8.9 8.6 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.1 8.6 22 9.3 17 14 18.2 21 12 17.6 5.8 21 7 14 2 9.3 8.9 8.6 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.1 8.6 22 9.3 17 14 18.2 21 12 17.6 5.8 21 7 14 2 9.3 8.9 8.6 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.1 8.6 22 9.3 17 14 18.2 21 12 17.6 5.8 21 7 14 2 9.3 8.9 8.6 12 2"/></svg>
+            </div>
+            <blockquote>"Good service, comfortable fitting, and attention to detail. Would recommend them for custom stitching."</blockquote>
+            <div class="testi-foot"><strong>Customer Name</strong><span>Doctor Coats</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq">
+      <div class="container faq-wrap">
+        <h2>Good Questions Deserve Clear Answers.</h2>
+        <div class="faq-list">
+          <details open>
+            <summary>What types of clothes do you stitch?
+              <svg class="chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">We provide custom stitching for school uniforms, doctor coats, corporate uniforms, kids wear, karate uniforms, petrol pump uniforms, hotel uniforms, and other clothing requirements.</div>
+          </details>
+          <details>
+            <summary>Do you accept bulk orders?
+              <svg class="chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">Yes. We take bulk orders for institutions, companies, and organizations. Please send us your requirements and we will share the details.</div>
+          </details>
+          <details>
+            <summary>Can I customize the design and size?
+              <svg class="chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">Yes. Your designs, sizes, and preferences guide every order.</div>
+          </details>
+          <details>
+            <summary>Can you stitch uniforms according to company requirements?
+              <svg class="chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">Yes. We understand your requirements before bringing your order to life.</div>
+          </details>
+          <details>
+            <summary>How can I place an order?
+              <svg class="chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">Fill in the enquiry form above with your name, phone number, and optional email. We will get in touch to understand your requirements.</div>
+          </details>
+          <details>
+            <summary>How long does an order take?
+              <svg class="chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">Timelines depend on the order size and requirements. We will confirm the delivery schedule when we speak with you.</div>
+          </details>
+          <details>
+            <summary>Do you accept small orders?
+              <svg class="chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">Please contact us with your requirements and we will let you know what we can offer.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta">
+      <div class="cta-inner">
+        <h2>Let's Make Your Next Order a Perfect Fit.</h2>
+        <p>Have a uniform requirement? Let's turn your ideas into quality-stitched clothing.</p>
+        <a href="#contact" class="btn btn-gold">Start Your Enquiry →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo">APR Garments</span>
+          <span class="tag">Quality Stitching. Creating Confidence.</span>
+          <p>Custom stitching and uniform manufacturing solutions designed around your needs.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">School Uniforms</a></li>
+            <li><a href="#services">Doctor Coats</a></li>
+            <li><a href="#services">Corporate Wear</a></li>
+            <li><a href="#services">Kids Wear</a></li>
+            <li><a href="#services">Karate Uniforms</a></li>
+            <li><a href="#services">Petrol Pump Uniforms</a></li>
+            <li><a href="#services">Hotel Uniforms</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <div class="contact-line">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d8c5a5" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            <a href="tel:+918072521493">+91 80725 21493</a>
+          </div>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.2V11H7v4h3v5h4v-5h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4 9h4v12H4zM6 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm5 6h4v2c.6-1 1.9-2.2 4-2.2 4.2 0 5 2.6 5 6V21h-4v-5.6c0-1.4 0-3.1-1.9-3.1s-2.1 1.5-2.1 3V21h-4z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">© 2026 APR Garments. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    // ----- Mobile menu -----
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', function () {
+      const open = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(open));
+    });
+    navLinks.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        navLinks.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // ----- Enquiry form -> Google Sheets (Apps Script) -----
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz-vEixOJ8GIXsVgc7n9yGLlAQLRlAbydcK0Fpg7kqb5evi7suMbD9fhvZGkThax050lQ/exec";
+
+    const form = document.getElementById('enquiryForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const statusEl = document.getElementById('formStatus');
+    const btnLabel = submitBtn.textContent;
+
+    function setLoading(isLoading) {
+      submitBtn.disabled = isLoading;
+      submitBtn.textContent = isLoading ? 'Sending…' : btnLabel;
+    }
+
+    function showSuccess() {
+      setLoading(false);
+      statusEl.className = 'form-status ok';
+      statusEl.textContent = 'Thank you! We have received your enquiry and will be in touch shortly.';
+      form.reset();
+    }
+
+    function showError() {
+      setLoading(false);
+      statusEl.className = 'form-status err';
+      statusEl.textContent = 'Something went wrong. Please try again or call us directly.';
+    }
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const nameEl = document.getElementById('name');
+      const phoneEl = document.getElementById('phone');
+      const emailEl = document.getElementById('email');
+
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      const name = nameEl.value.trim();
+      const email = emailEl.value.trim();
+      const phone = phoneEl.value.trim();
+
+      const url = SCRIPT_URL + "?" + new URLSearchParams({ name, email, phone });
+
+      statusEl.className = 'form-status';
+      statusEl.textContent = '';
+      setLoading(true);
+
+      fetch(url, { method: "GET", mode: "no-cors" })
+        .then(() => showSuccess())
+        .catch(() => showError());
+    });
+  </script>
+</body>
+</html>
